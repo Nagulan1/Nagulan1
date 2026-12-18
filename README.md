@@ -1,21 +1,28 @@
 <h1 align="center">Hi, I’m Nagulan</h1>
-<p align="center"><strong>Software developer · AI agents & developer tools</strong><br>Open to AI engineering roles and internships</p>
-
-My background is in mobile development. When an upload stalls, a log can tell you which request failed. Working out *why* it failed takes more context. That’s the problem I’m exploring with **LogLens**.
+<p align="center"><strong>Software developer working on AI agents and debugging tools</strong></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nagularajan-sp/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>&nbsp;
+  <a href="https://x.com/NagulSp"><img alt="X @NagulSp" src="https://img.shields.io/badge/%40NagulSp-24292F?style=for-the-badge&logo=x&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/Nagulan1?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-087F72?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
+<p align="center">Open to AI engineering roles and internships</p>
 
 ## LogLens · AI for incident investigation
 
-I built LogLens to group related errors, put events in order, and link each finding back to the original log entries. It retrieves troubleshooting guidance and keeps possible causes separate from what the logs confirm.
+When a mobile upload stalls, the first error rarely tells the whole story. I built **LogLens** to help developers reconstruct what happened and decide what to check next.
 
-> **Example** · A timeout tells us a request took too long. Before blaming the network, check whether other requests succeeded at the same time.
+It groups related errors into a timeline, links findings to the original logs, and retrieves troubleshooting guidance. Each summary separates confirmed events from possible causes.
+
+> **A debugging example**  
+> A request timed out. Did other uploads succeed at the same moment? That’s a useful check before blaming the network.
 
 `Python`  `FastAPI`  `Gemini API`  `RAG`
 
-## Explore my code
+## Selected repositories
 
-| Project | What to look for |
+| Project | What I built |
 | :--- | :--- |
-| [**RouteJournal**](https://github.com/Nagulan1/RouteJournal) | How a Kotlin app schedules background location updates, stores them in Realm, and replays a route on Google Maps. |
-| [**Python solutions**](https://github.com/Nagulan1/leetcode-solutions) | My implementations of data structure and algorithm problems in Python. |
+| [**RouteJournal**](https://github.com/Nagulan1/RouteJournal) | A Kotlin app that records locations in the background, stores them in Realm, and replays routes on Google Maps. |
+| [**Python solutions**](https://github.com/Nagulan1/leetcode-solutions) | My solutions to LeetCode problems on data structures and algorithms. |
 
-I’m currently exploring how agents choose tools and how to check whether their answers are supported by the evidence they retrieve.
+**Currently exploring** how AI agents select tools and how to verify their answers against the sources they retrieve.
